@@ -387,19 +387,7 @@ The subscription lifecycle data should be incorporated to calculate customer chu
 
 **Metrics to monitor:** Monthly churn rate, customer retention, cohort retention, and subscription lifetime.
 
-## 8. Dataset Attribution
-
-**Dataset:** SaaS Subscriptions, Customers, Invoices and Payments Dataset
-
-**Source:** Analytics Engineering
-
-**Dataset link:** https://www.analyticsengineering.com/datasets/saas-subscriptions
-
-This project was completed independently for learning and portfolio development purposes.
-
-The original dataset documentation and license should be followed when redistributing source data.
-
-## 9. My Thought Process
+## 8. My Thought Process
 
 With my growing experience in Data Analytics, I realised that problem-solving and understanding business requirements are some of the most important skills a Data Analyst needs.
 
@@ -431,7 +419,7 @@ I have included the important findings, analytical approach, and metric limitati
 
 If you would like to discuss this project or connect with me as I continue learning and growing in Data Analytics, feel free to connect!
 
-## 10. Connect:
+## 9. Connect:
 
 LinkedIn: www.linkedin.com/in/vishvi-vishvi-518046360
 
